@@ -102,7 +102,7 @@
     "encoding": "^0.1.13",
     "eslint": "^9.0.0",
     "eslint-config-next": "^16.4.1",
-    "ethers": "^6.16.0",
+    "ethers": "^6.17.0",
     "ethers-multicall-provider": "^5.0.0",
     "faker": "4.1.0",
     "form-data": "^4.0.5",
